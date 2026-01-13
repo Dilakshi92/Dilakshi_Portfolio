@@ -1,0 +1,201 @@
+/* Projects Section Styles */
+.projects {
+    background-color: #ffffff;
+    padding: 80px 20px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+[data-theme="dark"] .projects {
+    background-color: #0f172a;
+}
+
+.projects-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Section Title */
+.projects-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1a1a2e;
+    text-align: center;
+    margin: 0 0 12px 0;
+    position: relative;
+}
+
+[data-theme="dark"] .projects-title {
+    color: #f1f5f9;
+}
+
+.projects-title::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background-color: #3b82f6;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 48px;
+}
+
+/* Project Card */
+.project-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    border: 1px solid #f1f5f9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-theme="dark"] .project-card {
+    background-color: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] .project-card:hover {
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* Project Image */
+.project-image-wrapper {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background-color: #f1f5f9;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    border: 2px solid rgba(59, 130, 246, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.3), inset 0 0 15px rgba(59, 130, 246, 0.05);
+}
+
+[data-theme="dark"] .project-image-wrapper {
+    background-color: #334155;
+    border-color: rgba(96, 165, 250, 0.5);
+    box-shadow: 0 0 18px rgba(96, 165, 250, 0.4), inset 0 0 15px rgba(96, 165, 250, 0.1);
+}
+
+.project-image-wrapper:hover {
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.5), 0 0 40px rgba(59, 130, 246, 0.25), inset 0 0 15px rgba(59, 130, 246, 0.1);
+    border-color: rgba(59, 130, 246, 0.6);
+}
+
+[data-theme="dark"] .project-image-wrapper:hover {
+    box-shadow: 0 0 30px rgba(96, 165, 250, 0.6), 0 0 50px rgba(59, 130, 246, 0.4), inset 0 0 20px rgba(96, 165, 250, 0.15);
+    border-color: rgba(96, 165, 250, 0.7);
+}
+
+.project-image {
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.05);
+}
+
+/* Project Content */
+.project-content {
+    padding: 24px;
+}
+
+.project-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0 0 12px 0;
+}
+
+[data-theme="dark"] .project-name {
+    color: #f1f5f9;
+}
+
+.project-description {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.7;
+    margin: 0 0 16px 0;
+}
+
+[data-theme="dark"] .project-description {
+    color: #cbd5e1;
+}
+
+/* Project Tags */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tag {
+    font-size: 12px;
+    color: #3b82f6;
+    background-color: #eff6ff;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+[data-theme="dark"] .project-tag {
+    background-color: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+}
+
+/* Responsive - Tablet */
+@media (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+}
+
+/* Responsive - Mobile */
+@media (max-width: 600px) {
+    .projects {
+        padding: 60px 16px;
+    }
+
+    .projects-title {
+        font-size: 24px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 36px;
+    }
+
+    .project-image-wrapper {
+        height: 160px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-name {
+        font-size: 16px;
+    }
+
+    .project-description {
+        font-size: 13px;
+    }
+}
